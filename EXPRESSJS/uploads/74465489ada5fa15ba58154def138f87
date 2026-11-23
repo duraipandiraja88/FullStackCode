@@ -1,0 +1,14 @@
+C:\software\mongodb-database-tools-windows-x86_64-100.19.1\bin>mongorestore --db clouddatabase "C:\Users\durai\Desktop\backup"
+2026-10-14T12:47:46.051+0530    The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+2026-10-14T12:47:46.053+0530    building a list of collections to restore from `C:\Users\durai\Desktop\backup` dir
+2026-10-14T12:47:46.054+0530    don't know what to do with subdirectory `backup\clouddatabase`, skipping...
+2026-10-14T12:47:46.054+0530    0 document(s) restored successfully. 0 document(s) failed to restore.
+
+C:\software\mongodb-database-tools-windows-x86_64-100.19.1\bin>mongorestore --nsInclude="clouddatabase.*" "C:\Users\durai\Desktop\backup"
+2026-10-14T12:49:06.252+0530    preparing collections to restore from
+2026-10-14T12:49:06.254+0530    don't know what to do with file `C:\Users\durai\Desktop\backup\clouddatabase\prelude.json`, skipping...
+2026-10-14T12:49:06.254+0530    reading metadata for `clouddatabase.students` from `C:\Users\durai\Desktop\backup\clouddatabase\students.metadata.json`
+2026-10-14T12:49:06.270+0530    restoring `clouddatabase.students` from `C:\Users\durai\Desktop\backup\clouddatabase\students.bson`
+2026-10-14T12:49:06.281+0530    finished restoring `clouddatabase.students` (3 documents, 0 failures)
+2026-10-14T12:49:06.281+0530    no indexes to restore for collection `clouddatabase.students`
+2026-10-14T12:49:06.281+0530    3 document(s) restored successfully. 0 document(s) failed to restore.

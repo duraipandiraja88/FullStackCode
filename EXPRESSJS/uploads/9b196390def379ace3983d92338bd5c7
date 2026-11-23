@@ -1,0 +1,130 @@
+how to apply styles for different selectors
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+    <style>
+ 
+       #hi{
+        color:blue;
+ 
+        background-color: brown;
+        padding: 20px;
+        border-radius: 20px;
+       
+           
+ 
+ 
+        } */
+ 
+ 
+ 
+        /* [type="number"] {
+ 
+ 
+ 
+            background-color: aqua;
+            border-radius: 4px;
+            padding:10px;
+        } */
+ 
+ 
+ 
+        /* .one{
+            color:brown;
+        } */
+ 
+ 
+ 
+ 
+/*
+        h1,h2,p{
+            color:blue;
+ 
+ 
+ 
+ 
+ 
+        } */
+ 
+ 
+  /* * {
+   
+    background-color: green;
+ 
+}
+ 
+ 
+ 
+        h1{
+            color:aqua;
+        }
+ 
+        h2{
+            color: red;
+        } */
+ 
+ 
+        /* p::first-line{
+            color: aqua;
+ 
+        }
+ 
+ 
+        h1::after{
+ 
+            content: "Where";
+            color:blue;
+ 
+        }
+ 
+ 
+ 
+ 
+    </style>
+</head>
+<body>
+ 
+ 
+    <!-- <input type="number" placeholder="Enter the number">
+    <input type="text" placeholder="Enter text field"> -->
+ 
+ 
+ 
+    <!-- <div class="one">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. In, velit ratione maiores voluptate eos nihil perspiciatis et molestias natus suscipit.</p>
+    </div>
+ -->
+ 
+ 
+<!-- <h1>hi where are you</h1>
+<h2> I am </h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, debitis.</p>
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+    <!-- <h1 id="hi">Hello</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus saepe harum suscipit repudiandae odit nesciunt ab quasi nihil ullam possimus!</p>
+ 
+ 
+    <h1>
+     -->
+ 
+     <!-- <h1>hi </h1>
+     <h2>How</h2> -->
+ 
+ 
+     <!-- <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic, atque.</p> -->
+     <!-- <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.<br> Suscipit dicta quod voluptate facere quasi blanditiis.</p>
+     <button>Submit</button> -->
+ 
+     <h1>Hi Hello</h1>
+</body>
+</html>
