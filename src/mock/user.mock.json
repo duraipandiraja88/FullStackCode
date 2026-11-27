@@ -1,0 +1,86 @@
+{
+    "CreateUserData": {
+        "data": {
+            "UserID": 3,
+            "UserName": "Mariappan",
+            "UserCode": "USR003",
+            "Password": "12341234",
+            "Role": "Admin",
+            "UserDepartment": "DevOps",
+            "Status": "Active",
+            "CreatedBy": "Admin",
+            "CreatedDate": "2026-02-11T04:39:48.728Z",
+            "IsDeleted": false,
+            "ModifiedBy": null,
+            "ModifiedDate": null
+        },
+        "status": 200,
+        "message": "[Mock] User has been created successfully"
+    },
+    "ReadUserData": {
+        "data": [
+            {
+                "UserID": 2,
+                "UserName": "Nalladurai",
+                "UserCode": "USR002",
+                "Status": "Active",
+                "CreatedBy": "Admin",
+                "IsDeleted": false,
+                "UserDepartment": "Development",
+                "Password": "12341234",
+                "Role": "Admin",
+                "CreatedDate": "2026-02-10T07:51:39.214Z"
+            },
+            {
+                "UserID": 1,
+                "UserName": "Nalan",
+                "UserCode": "USR001",
+                "Status": "Active",
+                "CreatedBy": "Admin",
+                "IsDeleted": false,
+                "UserDepartment": "Training",
+                "Password": "12341234",
+                "Role": "User",
+                "CreatedDate": "2026-02-10T07:50:00.000Z"
+            }
+        ],
+        "status": 200,
+        "message": "[Mock] Users retrieved successfully"
+    },
+    "ReadOneUserData": {
+        "data": [
+            {
+                "userData": {
+                    "UserID": 3,
+                    "UserCode": "USR003",
+                    "UserName": "Mariappan"
+                }
+            }
+        ],
+        "status": 200,
+        "message": "[Mock] User retrieved successfully"
+    },
+    "UpdateUserData": {
+        "data": {
+            "count": 1
+        },
+        "status": 200,
+        "message": "[Mock] Users updated successfully"
+    },
+    "RemoveUserData": {
+        "data": {
+            "count": 1
+        },
+        "status": 200,
+        "message": "[Mock] Users removed successfully"
+    },
+    "ReadUserMetric": {
+        "data": {
+            "totalUser": 125,
+            "activeUser": 75,
+            "inactiveUser": 35
+        },
+        "status": 200,
+        "message": "[Mock] User metric readed successfully"
+    }
+}

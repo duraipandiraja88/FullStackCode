@@ -1,0 +1,91 @@
+// Generator configuration for Prisma Client
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-1.1.x", "linux-musl"]
+}
+
+// Datasource configuration for PostgreSQL
+datasource db {
+  provider = "postgres"
+  url      = env("DATABASE_URL")
+}
+
+// This is the Asset table and its fields
+model Asset {
+  AssetID       Int       @id(map: "PK_Asset") @default(autoincrement())
+  AssetName     String    @db.VarChar(50)
+  AssetCode     String    @unique @db.VarChar(50)
+  SerialNumber  String    @unique @db.VarChar(50)
+  Status        String    @db.VarChar(50)
+  Category      String    @db.VarChar(50)
+  PurchaseDate  DateTime?
+  UserID        Int?
+  CreatedBy     String    @db.VarChar(50)
+  CreatedDate   DateTime  @default(now()) @db.Timestamp(6)
+  IsDeleted     Boolean   @default(false)
+  ModifiedBy    String?   @db.VarChar(50)
+  ModifiedDate  DateTime? @db.Timestamp(6)
+
+  // Relations
+  User              User?              @relation(fields: [UserID], references: [UserID]) // Link to User model (optional)
+  AssetMaintenances AssetMaintenance[] // Reverse constraint: Relation from Asset model to AssetMaintenance model
+}
+
+// This is the User table and its fields
+model User {
+  UserID         Int       @id(map: "PK_User") @default(autoincrement())
+  UserName       String    @db.VarChar(50)
+  UserCode       String    @db.VarChar(50)
+  Password       String?   @db.VarChar(15)
+  Role           String
+  UserDepartment String
+  Status         String    @db.VarChar(50)
+  CreatedBy      String    @db.VarChar(50)
+  CreatedDate    DateTime  @default(now()) @db.Timestamp(6)
+  IsDeleted      Boolean   @default(false)
+  ModifiedBy     String?   @db.VarChar(50)
+  ModifiedDate   DateTime? @db.Timestamp(6)
+
+  // Relations
+  Asset             Asset[] // Reverse constraint: Relation from User model to Asset model
+  AssetMaintenances AssetMaintenance[] // Reverse constraint: Relation from User model to AssetMaintenance model
+  logs              Log[]
+}
+
+// This is the AssetMaintenance table and its fields
+model AssetMaintenance {
+  MaintenanceID Int       @id(map: "PK_AssetMaintenance") @default(autoincrement())
+  AssetID       Int
+  UserID        Int
+  Issue         String    @db.VarChar(50)
+  StartDate     DateTime
+  EndDate       DateTime?
+  Status        String    @db.VarChar(50)
+  Description   String?   @db.VarChar(100)
+  CreatedBy     String    @db.VarChar(50)
+  CreatedDate   DateTime  @default(now()) @db.Timestamp(6)
+  IsDeleted     Boolean   @default(false)
+  ModifiedBy    String?   @db.VarChar(50)
+  ModifiedDate  DateTime? @db.Timestamp(6)
+
+  // Relations
+  Asset Asset @relation(fields: [AssetID], references: [AssetID])
+  User  User  @relation(fields: [UserID], references: [UserID])
+}
+
+model Log {
+  LogID         Int       @id(map: "PK_Log") @default(autoincrement())
+  UserID        Int?
+  ApiMethod     String    @db.VarChar(50)
+  ApiURL        String    @db.VarChar(150)
+  ApiStatusCode Int
+  ApiMessage    String    @db.VarChar(250)
+  ApiName       String    @db.VarChar(50)
+  ApiRequest    String?   @db.VarChar(500)
+  CreatedBy     String    @db.VarChar(50)
+  CreatedDate   DateTime  @default(now()) @db.Timestamp(6)
+  ModifiedBy    String?   @db.VarChar(50)
+  ModifiedDate  DateTime? @db.Timestamp(6)
+
+  User User? @relation(fields: [UserID], references: [UserID])
+}

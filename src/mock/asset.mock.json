@@ -1,0 +1,76 @@
+{
+  "CreateAssetData": {
+    "status": 201,
+    "message": "Asset created successfully",
+    "data": {
+      "AssetID": 1,
+      "AssetCode": "AST-001",
+      "SerialNumber": "SN-1001",
+      "AssetName": "Table",
+      "Category": "Furniture",
+      "Status": "Active",
+      "PurchaseDate": "2025-01-15T00:00:00.000Z",
+      "UserID": 1,
+      "CreatedBy": "admin",
+      "IsDeleted": false
+    }
+  },
+  "ReadAssetData": {
+    "status": 200,
+    "message": "Assets retrieved successfully",
+    "data": [
+      {
+        "AssetID": 1,
+        "AssetName": "Table",
+        "AssetCode": "AST-001",
+        "SerialNumber": "SN-1001",
+        "Status": "Active",
+        "PurchaseDate": "2025-01-15T00:00:00.000Z",
+        "CreatedBy": "admin",
+        "IsDeleted": false,
+        "UserID": 1,
+        "Category": "Furniture",
+        "UserName": "Admin User"
+      }
+    ]
+  },
+  "UpdateAssetData": {
+    "status": 200,
+    "message": "Asset updated successfully",
+    "data": {
+      "AssetID": 1,
+      "AssetName": "Table",
+      "AssetCode": "AST-001",
+      "SerialNumber": "SN-1001",
+      "Status": "Active",
+      "Category": "Furniture",
+      "PurchaseDate": "2025-01-15T00:00:00.000Z",
+      "UserID": 1,
+      "ModifiedBy": "admin",
+      "ModifiedDate": "2026-11-26T14:30:00.000Z",
+      "IsDeleted": false
+    }
+  },
+  "DeleteAssetData": {
+    "status": 200,
+    "message": "Asset deleted successfully",
+    "data": {
+      "AssetID": 1,
+      "AssetName": "Table",
+      "AssetCode": "AST-001",
+      "IsDeleted": true,
+      "ModifiedBy": "admin",
+      "ModifiedDate": "2026-11-26T14:30:00.000Z"
+    }
+  },
+  "MetricAssetData": {
+    "data": {
+      "totalAssets": 10,
+      "assignedAssets": 4,
+      "availableAssets": 5,
+      "damagedAssets": 1
+    },
+    "status": 200,
+    "message": "Asset Metrics retrieved Successfully"
+  }
+}

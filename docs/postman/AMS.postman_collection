@@ -1,0 +1,393 @@
+{
+  "info": {
+    "_postman_id": "6b6a1deb-9138-44c1-8bf0-6aba43d4dd93",
+    "name": "AMS Base Code",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "37103019"
+  },
+  "item": [
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "Create User",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"data\": {\n        \"UserName\": \"Nalladurai\",\n        \"CreatedBy\": \"Admin\",\n        \"UserCode\": \"USR001\",\n        \"UserDepartment\": \"Training\",\n        \"Status\": \"Active\",\n        \"Password\": \"12345678\",\n        \"Role\": \"Admin\"\n    }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:6046/api/user/create/user",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "create",
+                "user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Read Users",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"filter\": {\n        \"IsDeleted\": false\n    },\n    \"fields\": {},\n    \"page\": 0,\n    \"limit\": 100,\n    \"sort\": {\n        \"CreatedDate\": \"desc\"\n    }\n}\n// {\n//     \"UserName\": \"Nalladurai\",\n//     \"Password\": \"123456787\",\n//     \"isLogin\": true\n// }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:6046/api/user/read/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "read",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Read One User",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:6046/api/user/read/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "read",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Edit User",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"filter\": {\n        \"UserID\": 1\n    },\n    \"fields\": {\n        \"IsDeleted\": false\n    }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:6046/api/user/edit/user",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "edit",
+                "user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:6046/api/user/delete/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "delete",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User Metric",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "0",
+                  "value": {
+                    "key": "password",
+                    "value": "PO2392349MNJKW",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "1",
+                  "value": {
+                    "key": "username",
+                    "value": "234LKJH823423",
+                    "type": "string"
+                  },
+                  "type": "any"
+                },
+                {
+                  "key": "password",
+                  "value": "password123",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:6046/api/user/metric/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "6046",
+              "path": [
+                "api",
+                "user",
+                "metric",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
